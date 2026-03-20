@@ -1,0 +1,14 @@
+<form th:action="@{/register}" method="post">
+    <input type="text" name="username" class="form-control mb-3" placeholder="Tên đăng nhập mới" required>
+    <input type="password" name="password" class="form-control mb-3" placeholder="Mật khẩu" required>
+
+    <div class="mb-3">
+        <label class="form-label text-muted small">Chọn phân quyền (Dành cho Test):</label>
+        <select name="role" class="form-select">
+            <option value="ROLE_USER">Khách hàng (Chỉ xem)</option>
+            <option value="ROLE_ADMIN">Quản trị viên (Thêm/Sửa/Xóa)</option>
+        </select>
+    </div>
+    <button type="submit" class="btn btn-success w-100 mb-2">Đăng ký ngay</button>
+    <a href="/login" class="btn btn-link w-100 text-center">Quay lại đăng nhập</a>
+</form>
